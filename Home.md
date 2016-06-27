@@ -17,6 +17,12 @@ My coding life
 * [中国大学MOOC](http://www.icourse163.org/)
 * [菜鸟教程](http://www.runoob.com)  
 
+#音视频
+
+#语音识别
+[pocketspinx-android编译使用](https://github.com/Thinkerfans/Coding/blob/master/pocketspinx-android编译使用.md)
+
+
 # Work
 * [豌豆荚开发者中心](http://developer.wandoujia.com/)
 * [360开发平台](http://dev.360.cn/)
