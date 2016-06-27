@@ -19,3 +19,4 @@ My coding life
 * [iTunes Connect] (https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/)
 
 #My style
+* [如何快速掌握一门编程语言基础知识的学习框架](https://github.com/Thinkerfans/Coding/blob/master/如何快速掌握一门编程语言基础学习框架.md)
