@@ -1,1 +1,8 @@
-Welcome to the Coding wiki!
+My coding life 
+#Java
+
+#Android
+
+#IOS
+
+#Window
