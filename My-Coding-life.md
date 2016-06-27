@@ -1,7 +1,0 @@
-#Java
-
-#Android
-
-#IOS
-
-#Window
