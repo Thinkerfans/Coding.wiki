@@ -16,6 +16,6 @@ My coding life
 # Work
 * [豌豆荚开发者中心](http://developer.wandoujia.com/)
 * [360开发平台](http://dev.360.cn/)
-* [iTunesConnect] (https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/)
+* [iTunes Connect] (https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/)
 
 #My style
