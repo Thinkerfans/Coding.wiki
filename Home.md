@@ -3,9 +3,12 @@ My coding life
 #Java
 
 #Android
-[Android Studio 快捷键小结](https://github.com/Thinkerfans/Coding/blob/master/Android%20Studio%20快捷键小结.md)
+[Android Studio 快捷键小结](https://github.com/Thinkerfans/Coding/blob/master/Android%20Studio%20快捷键小结.md)  
+[Android Gradle构建项目解读](https://github.com/Thinkerfans/Coding/blob/master/Android%20Gradle构建项目解读.md)
+[Android gradlew 工具常用命令](https://github.com/Thinkerfans/Coding/blob/master/Android%20gradlew%20工具常用命令.md)
 
 #IOS
+[CocoaPods使用](https://github.com/Thinkerfans/Coding/blob/master/CocoaPods使用.md)
 
 #Window
 
