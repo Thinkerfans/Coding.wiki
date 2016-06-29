@@ -20,7 +20,7 @@ My coding life
 #音视频
 
 #语音识别
-[pocketsphinx-android编译使用](https://github.com/Thinkerfans/Coding/blob/master/pocketspinx-android编译使用.md)
+[pocketsphinx-android编译使用](https://github.com/Thinkerfans/Coding/blob/master/pocketsphinx-android编译使用.md)
 [pocketsphinx-ios编译使用](https://github.com/Thinkerfans/Coding/blob/master/pocketspinx-IOS编译使用.md)
 
 
